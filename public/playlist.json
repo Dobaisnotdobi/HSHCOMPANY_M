@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-11-24T04:07:50.074Z",
+  "generatedAt": "2026-11-28T01:32:01.678Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 185,
-  "detailMatchCount": 265,
+  "summaryMatchCount": 186,
+  "detailMatchCount": 261,
   "items": [
+    {
+      "key": "6063:kPVQEPyl78I",
+      "articleId": "6063",
+      "articleTitle": "TOO CLOSE - Dimo Rex (feat. Suen)",
+      "writer": "해온반",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6063",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6063",
+      "videoId": "kPVQEPyl78I",
+      "watchUrl": "https://www.youtube.com/watch?v=kPVQEPyl78I",
+      "embedUrl": "https://www.youtube.com/embed/kPVQEPyl78I",
+      "originalUrl": "https://youtu.be/kPVQEPyl78I?",
+      "origin": "summary",
+      "writeTimestamp": 1795791850540
+    },
     {
       "key": "6021:1Cmv7EuqbVw",
       "articleId": "6021",
@@ -46,6 +60,20 @@
       "originalUrl": "https://www.youtube.com/embed/O-pI5gMbpMI?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1795164479887
+    },
+    {
+      "key": "5902:ll3_vdZALyA",
+      "articleId": "5902",
+      "articleTitle": "요즘 뜨는사람인거같습니다",
+      "writer": "영떡이랑",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5902",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5902",
+      "videoId": "ll3_vdZALyA",
+      "watchUrl": "https://www.youtube.com/watch?v=ll3_vdZALyA",
+      "embedUrl": "https://www.youtube.com/embed/ll3_vdZALyA",
+      "originalUrl": "https://youtube.com/shorts/ll3_vdZALyA?",
+      "origin": "detail",
+      "writeTimestamp": 1794756390323
     },
     {
       "key": "5851:CZOEcmKWaKw",
@@ -4458,48 +4486,6 @@
       "writeTimestamp": 1777700520883
     },
     {
-      "key": "2176:GxChUrrY4bc",
-      "articleId": "2176",
-      "articleTitle": "요즘 이 노래에 빠져서 헤어나어지 못 하고 있음",
-      "writer": "2400시간",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2176",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2176",
-      "videoId": "GxChUrrY4bc",
-      "watchUrl": "https://www.youtube.com/watch?v=GxChUrrY4bc",
-      "embedUrl": "https://www.youtube.com/embed/GxChUrrY4bc",
-      "originalUrl": "https://youtu.be/GxChUrrY4bc?",
-      "origin": "detail",
-      "writeTimestamp": 1777559801880
-    },
-    {
-      "key": "2176:7mDDM0eBWR0",
-      "articleId": "2176",
-      "articleTitle": "요즘 이 노래에 빠져서 헤어나어지 못 하고 있음",
-      "writer": "2400시간",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2176",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2176",
-      "videoId": "7mDDM0eBWR0",
-      "watchUrl": "https://www.youtube.com/watch?v=7mDDM0eBWR0",
-      "embedUrl": "https://www.youtube.com/embed/7mDDM0eBWR0",
-      "originalUrl": "https://youtu.be/7mDDM0eBWR0?",
-      "origin": "detail",
-      "writeTimestamp": 1777559801880
-    },
-    {
-      "key": "2176:kBvCCRnp8ZM",
-      "articleId": "2176",
-      "articleTitle": "요즘 이 노래에 빠져서 헤어나어지 못 하고 있음",
-      "writer": "2400시간",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2176",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2176",
-      "videoId": "kBvCCRnp8ZM",
-      "watchUrl": "https://www.youtube.com/watch?v=kBvCCRnp8ZM",
-      "embedUrl": "https://www.youtube.com/embed/kBvCCRnp8ZM",
-      "originalUrl": "https://youtu.be/kBvCCRnp8ZM?",
-      "origin": "detail",
-      "writeTimestamp": 1777559801880
-    },
-    {
       "key": "2148:Z2neajn3mCI",
       "articleId": "2148",
       "articleTitle": "'나는 *****를 말할 수 있는 유일한 아시아인이야'",
@@ -6276,34 +6262,6 @@
       "originalUrl": "https://www.youtube.com/watch?v=lgB2wOepRtM",
       "origin": "detail",
       "writeTimestamp": 1775986155610
-    },
-    {
-      "key": "902:7fBYwNQgbT8",
-      "articleId": "902",
-      "articleTitle": "Aimer - Ref:rain",
-      "writer": "벌레",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/902",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/902",
-      "videoId": "7fBYwNQgbT8",
-      "watchUrl": "https://www.youtube.com/watch?v=7fBYwNQgbT8",
-      "embedUrl": "https://www.youtube.com/embed/7fBYwNQgbT8",
-      "originalUrl": "https://www.youtube.com/embed/7fBYwNQgbT8?feature=oembed",
-      "origin": "detail",
-      "writeTimestamp": 1775980471533
-    },
-    {
-      "key": "898:tX7RDvVkxzU",
-      "articleId": "898",
-      "articleTitle": "그냥 개찐한 붐뱁을 26년도에 보여주는 개미친 미국 영포티들",
-      "writer": "Tyler the Creator",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/898",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/898",
-      "videoId": "tX7RDvVkxzU",
-      "watchUrl": "https://www.youtube.com/watch?v=tX7RDvVkxzU",
-      "embedUrl": "https://www.youtube.com/embed/tX7RDvVkxzU",
-      "originalUrl": "https://www.youtube.com/embed/tX7RDvVkxzU?feature=oembed",
-      "origin": "detail",
-      "writeTimestamp": 1775979110820
     }
   ]
 }
