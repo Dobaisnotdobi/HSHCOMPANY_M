@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T01:32:01.678Z",
+  "generatedAt": "2026-11-28T23:37:00.683Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
   "summaryMatchCount": 186,
-  "detailMatchCount": 261,
+  "detailMatchCount": 268,
   "items": [
     {
       "key": "6063:kPVQEPyl78I",
@@ -62,18 +62,18 @@
       "writeTimestamp": 1795164479887
     },
     {
-      "key": "5902:ll3_vdZALyA",
-      "articleId": "5902",
-      "articleTitle": "요즘 뜨는사람인거같습니다",
-      "writer": "영떡이랑",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5902",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5902",
-      "videoId": "ll3_vdZALyA",
-      "watchUrl": "https://www.youtube.com/watch?v=ll3_vdZALyA",
-      "embedUrl": "https://www.youtube.com/embed/ll3_vdZALyA",
-      "originalUrl": "https://youtube.com/shorts/ll3_vdZALyA?",
+      "key": "5873:oJ6ONf8VQe8",
+      "articleId": "5873",
+      "articleTitle": "투홀리스 신보 꼭 들어보십쇼",
+      "writer": "별명",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5873",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5873",
+      "videoId": "oJ6ONf8VQe8",
+      "watchUrl": "https://www.youtube.com/watch?v=oJ6ONf8VQe8",
+      "embedUrl": "https://www.youtube.com/embed/oJ6ONf8VQe8",
+      "originalUrl": "https://youtu.be/oJ6ONf8VQe8?",
       "origin": "detail",
-      "writeTimestamp": 1794756390323
+      "writeTimestamp": 1794596277607
     },
     {
       "key": "5851:CZOEcmKWaKw",
@@ -858,6 +858,20 @@
       "originalUrl": "https://www.youtube.com/embed/BVefEdktg5o?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1790669562873
+    },
+    {
+      "key": "5369:oJ6ONf8VQe8",
+      "articleId": "5369",
+      "articleTitle": "보컬로이드 샘플링으로 돌아온 플럭보이",
+      "writer": "Krucio",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5369",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5369",
+      "videoId": "oJ6ONf8VQe8",
+      "watchUrl": "https://www.youtube.com/watch?v=oJ6ONf8VQe8",
+      "embedUrl": "https://www.youtube.com/embed/oJ6ONf8VQe8",
+      "originalUrl": "https://youtu.be/oJ6ONf8VQe8?",
+      "origin": "detail",
+      "writeTimestamp": 1790592257590
     },
     {
       "key": "5368:Nd75UFryxbc",
@@ -1854,6 +1868,20 @@
       "writeTimestamp": 1785427038230
     },
     {
+      "key": "4299:yziKcd4YAkU",
+      "articleId": "4299",
+      "articleTitle": "JUSTHIS - Money Vs. Love: Dream",
+      "writer": "park123hon",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/4299",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/4299",
+      "videoId": "yziKcd4YAkU",
+      "watchUrl": "https://www.youtube.com/watch?v=yziKcd4YAkU",
+      "embedUrl": "https://www.youtube.com/embed/yziKcd4YAkU",
+      "originalUrl": "https://www.youtube.com/watch?v=yziKcd4YAkU",
+      "origin": "detail",
+      "writeTimestamp": 1784987003813
+    },
+    {
       "key": "4298:-EIZCnpFRb4",
       "articleId": "4298",
       "articleTitle": "여름에 밴드 찾아 듣는 그 맛 (feat. kwacamolee)",
@@ -1880,6 +1908,20 @@
       "originalUrl": "https://www.youtube.com/embed/DuBgP5G1yrI?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1784986332563
+    },
+    {
+      "key": "4296:oJ6ONf8VQe8",
+      "articleId": "4296",
+      "articleTitle": "slayr - having anxiety is annoying",
+      "writer": "ch1tkeyCHITWORLD",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/4296",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/4296",
+      "videoId": "oJ6ONf8VQe8",
+      "watchUrl": "https://www.youtube.com/watch?v=oJ6ONf8VQe8",
+      "embedUrl": "https://www.youtube.com/embed/oJ6ONf8VQe8",
+      "originalUrl": "https://youtu.be/oJ6ONf8VQe8?",
+      "origin": "detail",
+      "writeTimestamp": 1784943247003
     },
     {
       "key": "4283:59JTmJo2jLM",
@@ -3212,6 +3254,20 @@
       "writeTimestamp": 1780021537603
     },
     {
+      "key": "3359:oJ6ONf8VQe8",
+      "articleId": "3359",
+      "articleTitle": "세현님 Opium war 리뷰 기원 100일차입니다",
+      "writer": "한세현아잘지내냐",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/3359",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/3359",
+      "videoId": "oJ6ONf8VQe8",
+      "watchUrl": "https://www.youtube.com/watch?v=oJ6ONf8VQe8",
+      "embedUrl": "https://www.youtube.com/embed/oJ6ONf8VQe8",
+      "originalUrl": "https://youtu.be/oJ6ONf8VQe8?",
+      "origin": "detail",
+      "writeTimestamp": 1779981540993
+    },
+    {
       "key": "3358:cQC96MaNF90",
       "articleId": "3358",
       "articleTitle": "\"아무 의미 없어진 나의 산책\"",
@@ -4080,6 +4136,20 @@
       "writeTimestamp": 1778410959990
     },
     {
+      "key": "2735:oJ6ONf8VQe8",
+      "articleId": "2735",
+      "articleTitle": "북쪽 웨스트 EP",
+      "writer": "2400시간",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2735",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2735",
+      "videoId": "oJ6ONf8VQe8",
+      "watchUrl": "https://www.youtube.com/watch?v=oJ6ONf8VQe8",
+      "embedUrl": "https://www.youtube.com/embed/oJ6ONf8VQe8",
+      "originalUrl": "https://youtu.be/oJ6ONf8VQe8?",
+      "origin": "detail",
+      "writeTimestamp": 1778318384760
+    },
+    {
       "key": "2731:XkkEM40VwFo",
       "articleId": "2731",
       "articleTitle": "2.0 비와이/ BewhY (비와이) - SOUTHSIDE FREESTYLE",
@@ -4106,6 +4176,20 @@
       "originalUrl": "https://www.youtube.com/embed/XxJDpyETDjE?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1778253960517
+    },
+    {
+      "key": "2721:oJ6ONf8VQe8",
+      "articleId": "2721",
+      "articleTitle": "요즘 킫밀 오카시 지리는거 같음",
+      "writer": "2400시간",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2721",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2721",
+      "videoId": "oJ6ONf8VQe8",
+      "watchUrl": "https://www.youtube.com/watch?v=oJ6ONf8VQe8",
+      "embedUrl": "https://www.youtube.com/embed/oJ6ONf8VQe8",
+      "originalUrl": "https://youtu.be/oJ6ONf8VQe8?",
+      "origin": "detail",
+      "writeTimestamp": 1778252621780
     },
     {
       "key": "2715:reDvXLJBAtA",
@@ -4694,6 +4778,20 @@
       "originalUrl": "https://www.youtube.com/embed/5XNg9I__rVM?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1777433840017
+    },
+    {
+      "key": "2017:oJ6ONf8VQe8",
+      "articleId": "2017",
+      "articleTitle": "5월 1일에 발매되는 제 싱글을 한번 드셔보실렵니까",
+      "writer": "사애",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2017",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2017",
+      "videoId": "oJ6ONf8VQe8",
+      "watchUrl": "https://www.youtube.com/watch?v=oJ6ONf8VQe8",
+      "embedUrl": "https://www.youtube.com/embed/oJ6ONf8VQe8",
+      "originalUrl": "https://youtu.be/oJ6ONf8VQe8?",
+      "origin": "detail",
+      "writeTimestamp": 1777398239353
     },
     {
       "key": "2016:R-fB7jypYGo",
@@ -6166,6 +6264,20 @@
       "writeTimestamp": 1776012525673
     },
     {
+      "key": "957:oJ6ONf8VQe8",
+      "articleId": "957",
+      "articleTitle": "ericodoa - deep end",
+      "writer": "ch1tkeyCHITWORLD",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/957",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/957",
+      "videoId": "oJ6ONf8VQe8",
+      "watchUrl": "https://www.youtube.com/watch?v=oJ6ONf8VQe8",
+      "embedUrl": "https://www.youtube.com/embed/oJ6ONf8VQe8",
+      "originalUrl": "https://youtu.be/oJ6ONf8VQe8?",
+      "origin": "detail",
+      "writeTimestamp": 1776012027543
+    },
+    {
       "key": "955:pa4e5C_dLJA",
       "articleId": "955",
       "articleTitle": "kanye west-white lines",
@@ -6248,20 +6360,6 @@
       "originalUrl": "https://www.youtube.com/embed/lCv_XBTRVC0?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1775991619640
-    },
-    {
-      "key": "906:lgB2wOepRtM",
-      "articleId": "906",
-      "articleTitle": "내 가사는 내가사는 삶에서 나오는 시",
-      "writer": "yes창",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/906",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/906",
-      "videoId": "lgB2wOepRtM",
-      "watchUrl": "https://www.youtube.com/watch?v=lgB2wOepRtM",
-      "embedUrl": "https://www.youtube.com/embed/lgB2wOepRtM",
-      "originalUrl": "https://www.youtube.com/watch?v=lgB2wOepRtM",
-      "origin": "detail",
-      "writeTimestamp": 1775986155610
     }
   ]
 }
