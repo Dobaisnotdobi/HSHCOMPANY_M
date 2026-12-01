@@ -1,10 +1,38 @@
 {
-  "generatedAt": "2026-11-29T23:57:32.964Z",
+  "generatedAt": "2026-12-01T08:34:41.124Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 187,
-  "detailMatchCount": 260,
+  "summaryMatchCount": 189,
+  "detailMatchCount": 258,
   "items": [
+    {
+      "key": "6102:nAbeboc4FUM",
+      "articleId": "6102",
+      "articleTitle": "Conda(콘다) - 재 (feat. 이현준)",
+      "writer": "해온반",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6102",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6102",
+      "videoId": "nAbeboc4FUM",
+      "watchUrl": "https://www.youtube.com/watch?v=nAbeboc4FUM",
+      "embedUrl": "https://www.youtube.com/embed/nAbeboc4FUM",
+      "originalUrl": "https://youtu.be/nAbeboc4FUM?",
+      "origin": "summary",
+      "writeTimestamp": 1796047791940
+    },
+    {
+      "key": "6091:94TlIIVIORg",
+      "articleId": "6091",
+      "articleTitle": "[후식] JUSTHIS - Curse 치지직 라이브 영상",
+      "writer": "해온반",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6091",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6091",
+      "videoId": "94TlIIVIORg",
+      "watchUrl": "https://www.youtube.com/watch?v=94TlIIVIORg",
+      "embedUrl": "https://www.youtube.com/embed/94TlIIVIORg",
+      "originalUrl": "https://youtu.be/94TlIIVIORg?",
+      "origin": "summary",
+      "writeTimestamp": 1796010727277
+    },
     {
       "key": "6084:616BH0maMTc",
       "articleId": "6084",
@@ -116,6 +144,20 @@
       "originalUrl": "https://youtu.be/nzPbn_mvkzY?",
       "origin": "summary",
       "writeTimestamp": 1794368908030
+    },
+    {
+      "key": "5817:94TlIIVIORg",
+      "articleId": "5817",
+      "articleTitle": "이거다 올해의 앨범…",
+      "writer": "ch1tkeyCHITWORLD",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5817",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5817",
+      "videoId": "94TlIIVIORg",
+      "watchUrl": "https://www.youtube.com/watch?v=94TlIIVIORg",
+      "embedUrl": "https://www.youtube.com/embed/94TlIIVIORg",
+      "originalUrl": "https://youtu.be/94TlIIVIORg?",
+      "origin": "detail",
+      "writeTimestamp": 1794349278050
     },
     {
       "key": "5810:0kKJFD9OlQY",
@@ -928,6 +970,20 @@
       "originalUrl": "https://www.youtube.com/watch?v=m2BvjIN38Ik&amp;li",
       "origin": "detail",
       "writeTimestamp": 1790314847230
+    },
+    {
+      "key": "5319:94TlIIVIORg",
+      "articleId": "5319",
+      "articleTitle": "[추석 영화 추천] 넷플릭스 지ㅡ니어스 칸예 3부작 추천",
+      "writer": "해온반",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5319",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5319",
+      "videoId": "94TlIIVIORg",
+      "watchUrl": "https://www.youtube.com/watch?v=94TlIIVIORg",
+      "embedUrl": "https://www.youtube.com/embed/94TlIIVIORg",
+      "originalUrl": "https://youtu.be/94TlIIVIORg?",
+      "origin": "detail",
+      "writeTimestamp": 1790208666880
     },
     {
       "key": "5283:XPwnhxc3eu8",
@@ -1852,6 +1908,20 @@
       "originalUrl": "https://www.youtube.com/embed/cvGtjTA_pcU?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1785427038230
+    },
+    {
+      "key": "4346:94TlIIVIORg",
+      "articleId": "4346",
+      "articleTitle": "Big naughty-코발트와 네이비 그 사이",
+      "writer": "doh",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/4346",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/4346",
+      "videoId": "94TlIIVIORg",
+      "watchUrl": "https://www.youtube.com/watch?v=94TlIIVIORg",
+      "embedUrl": "https://www.youtube.com/embed/94TlIIVIORg",
+      "originalUrl": "https://youtu.be/94TlIIVIORg?",
+      "origin": "detail",
+      "writeTimestamp": 1785349767967
     },
     {
       "key": "4298:-EIZCnpFRb4",
@@ -6096,20 +6166,6 @@
       "writeTimestamp": 1776050380903
     },
     {
-      "key": "971:Kxk7qpY8cwE",
-      "articleId": "971",
-      "articleTitle": "ycs - vista",
-      "writer": "공백",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/971",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/971",
-      "videoId": "Kxk7qpY8cwE",
-      "watchUrl": "https://www.youtube.com/watch?v=Kxk7qpY8cwE",
-      "embedUrl": "https://www.youtube.com/embed/Kxk7qpY8cwE",
-      "originalUrl": "https://youtu.be/Kxk7qpY8cwE?",
-      "origin": "detail",
-      "writeTimestamp": 1776017657410
-    },
-    {
       "key": "970:WXDagpyphlo",
       "articleId": "970",
       "articleTitle": "009 - 집 ( home )",
@@ -6206,62 +6262,6 @@
       "originalUrl": "https://www.youtube.com/embed/3kgti2PIIK0?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1776010893590
-    },
-    {
-      "key": "936:BMJnGgX_N0A",
-      "articleId": "936",
-      "articleTitle": "‘나는 또 다시 너랑 가라앉고 있네’",
-      "writer": "KYVNG",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/936",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/936",
-      "videoId": "BMJnGgX_N0A",
-      "watchUrl": "https://www.youtube.com/watch?v=BMJnGgX_N0A",
-      "embedUrl": "https://www.youtube.com/embed/BMJnGgX_N0A",
-      "originalUrl": "https://www.youtube.com/embed/BMJnGgX_N0A?feature=oembed",
-      "origin": "detail",
-      "writeTimestamp": 1776003881570
-    },
-    {
-      "key": "930:wM_-NnMjCpA",
-      "articleId": "930",
-      "articleTitle": "외출하기 전",
-      "writer": "yes창",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/930",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/930",
-      "videoId": "wM_-NnMjCpA",
-      "watchUrl": "https://www.youtube.com/watch?v=wM_-NnMjCpA",
-      "embedUrl": "https://www.youtube.com/embed/wM_-NnMjCpA",
-      "originalUrl": "https://www.youtube.com/watch?v=wM_-NnMjCpA",
-      "origin": "detail",
-      "writeTimestamp": 1775996141707
-    },
-    {
-      "key": "930:lqm35nwZzi8",
-      "articleId": "930",
-      "articleTitle": "외출하기 전",
-      "writer": "yes창",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/930",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/930",
-      "videoId": "lqm35nwZzi8",
-      "watchUrl": "https://www.youtube.com/watch?v=lqm35nwZzi8",
-      "embedUrl": "https://www.youtube.com/embed/lqm35nwZzi8",
-      "originalUrl": "https://www.youtube.com/watch?v=lqm35nwZzi8&quot;, &quot;inputUrl&quot;: &quot;http",
-      "origin": "detail",
-      "writeTimestamp": 1775996141707
-    },
-    {
-      "key": "923:lCv_XBTRVC0",
-      "articleId": "923",
-      "articleTitle": "힙합 goat 켄황에 빠졌던 이유",
-      "writer": "Tyler the Creator",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/923",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/923",
-      "videoId": "lCv_XBTRVC0",
-      "watchUrl": "https://www.youtube.com/watch?v=lCv_XBTRVC0",
-      "embedUrl": "https://www.youtube.com/embed/lCv_XBTRVC0",
-      "originalUrl": "https://www.youtube.com/embed/lCv_XBTRVC0?feature=oembed",
-      "origin": "detail",
-      "writeTimestamp": 1775991619640
     }
   ]
 }
