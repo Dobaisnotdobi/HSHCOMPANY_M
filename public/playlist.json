@@ -1,10 +1,80 @@
 {
-  "generatedAt": "2026-12-01T08:34:41.124Z",
+  "generatedAt": "2026-12-02T15:22:05.189Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 189,
-  "detailMatchCount": 258,
+  "summaryMatchCount": 191,
+  "detailMatchCount": 267,
   "items": [
+    {
+      "key": "6132:xJy1bCLx_Kc",
+      "articleId": "6132",
+      "articleTitle": "칸예 웨스트(Ye) - OUT OF MY MIND",
+      "writer": "Kanye West",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6132",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6132",
+      "videoId": "xJy1bCLx_Kc",
+      "watchUrl": "https://www.youtube.com/watch?v=xJy1bCLx_Kc",
+      "embedUrl": "https://www.youtube.com/embed/xJy1bCLx_Kc",
+      "originalUrl": "https://youtu.be/xJy1bCLx_Kc?",
+      "origin": "summary",
+      "writeTimestamp": 1796199648830
+    },
+    {
+      "key": "6118:7GgwG90lGio",
+      "articleId": "6118",
+      "articleTitle": "개인적인 [LEMONADE] 수록곡 픽",
+      "writer": "KYVNG",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6118",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6118",
+      "videoId": "7GgwG90lGio",
+      "watchUrl": "https://www.youtube.com/watch?v=7GgwG90lGio",
+      "embedUrl": "https://www.youtube.com/embed/7GgwG90lGio",
+      "originalUrl": "https://www.youtube.com/embed/7GgwG90lGio?li",
+      "origin": "detail",
+      "writeTimestamp": 1796132273047
+    },
+    {
+      "key": "6118:KyF0AMcunVg",
+      "articleId": "6118",
+      "articleTitle": "개인적인 [LEMONADE] 수록곡 픽",
+      "writer": "KYVNG",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6118",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6118",
+      "videoId": "KyF0AMcunVg",
+      "watchUrl": "https://www.youtube.com/watch?v=KyF0AMcunVg",
+      "embedUrl": "https://www.youtube.com/embed/KyF0AMcunVg",
+      "originalUrl": "https://www.youtube.com/embed/KyF0AMcunVg?feature=oembed",
+      "origin": "detail",
+      "writeTimestamp": 1796132273047
+    },
+    {
+      "key": "6118:DJRrOBB8z8M",
+      "articleId": "6118",
+      "articleTitle": "개인적인 [LEMONADE] 수록곡 픽",
+      "writer": "KYVNG",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6118",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6118",
+      "videoId": "DJRrOBB8z8M",
+      "watchUrl": "https://www.youtube.com/watch?v=DJRrOBB8z8M",
+      "embedUrl": "https://www.youtube.com/embed/DJRrOBB8z8M",
+      "originalUrl": "https://www.youtube.com/embed/DJRrOBB8z8M?li",
+      "origin": "detail",
+      "writeTimestamp": 1796132273047
+    },
+    {
+      "key": "6110:ZAlvvG-1V4k",
+      "articleId": "6110",
+      "articleTitle": "[후식] 머쉬베놈 - 빠에 치지직 라이브 영상",
+      "writer": "해온반",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6110",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6110",
+      "videoId": "ZAlvvG-1V4k",
+      "watchUrl": "https://www.youtube.com/watch?v=ZAlvvG-1V4k",
+      "embedUrl": "https://www.youtube.com/embed/ZAlvvG-1V4k",
+      "originalUrl": "https://youtu.be/ZAlvvG-1V4k?",
+      "origin": "summary",
+      "writeTimestamp": 1796115627273
+    },
     {
       "key": "6102:nAbeboc4FUM",
       "articleId": "6102",
@@ -144,20 +214,6 @@
       "originalUrl": "https://youtu.be/nzPbn_mvkzY?",
       "origin": "summary",
       "writeTimestamp": 1794368908030
-    },
-    {
-      "key": "5817:94TlIIVIORg",
-      "articleId": "5817",
-      "articleTitle": "이거다 올해의 앨범…",
-      "writer": "ch1tkeyCHITWORLD",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5817",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5817",
-      "videoId": "94TlIIVIORg",
-      "watchUrl": "https://www.youtube.com/watch?v=94TlIIVIORg",
-      "embedUrl": "https://www.youtube.com/embed/94TlIIVIORg",
-      "originalUrl": "https://youtu.be/94TlIIVIORg?",
-      "origin": "detail",
-      "writeTimestamp": 1794349278050
     },
     {
       "key": "5810:0kKJFD9OlQY",
@@ -972,20 +1028,6 @@
       "writeTimestamp": 1790314847230
     },
     {
-      "key": "5319:94TlIIVIORg",
-      "articleId": "5319",
-      "articleTitle": "[추석 영화 추천] 넷플릭스 지ㅡ니어스 칸예 3부작 추천",
-      "writer": "해온반",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5319",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5319",
-      "videoId": "94TlIIVIORg",
-      "watchUrl": "https://www.youtube.com/watch?v=94TlIIVIORg",
-      "embedUrl": "https://www.youtube.com/embed/94TlIIVIORg",
-      "originalUrl": "https://youtu.be/94TlIIVIORg?",
-      "origin": "detail",
-      "writeTimestamp": 1790208666880
-    },
-    {
       "key": "5283:XPwnhxc3eu8",
       "articleId": "5283",
       "articleTitle": "오늘 100년제 듣고 문득 생각난 기리보이 몇 곡 🎧",
@@ -1292,6 +1334,20 @@
       "originalUrl": "https://www.youtube.com/embed/ENlLUljbX3k?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1788232585603
+    },
+    {
+      "key": "4901:Kxk7qpY8cwE",
+      "articleId": "4901",
+      "articleTitle": "싱드컵떼 이노래 듣고 깜짝 놀람...",
+      "writer": "솜니움",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/4901",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/4901",
+      "videoId": "Kxk7qpY8cwE",
+      "watchUrl": "https://www.youtube.com/watch?v=Kxk7qpY8cwE",
+      "embedUrl": "https://www.youtube.com/embed/Kxk7qpY8cwE",
+      "originalUrl": "https://youtu.be/Kxk7qpY8cwE?",
+      "origin": "detail",
+      "writeTimestamp": 1788181992693
     },
     {
       "key": "4895:BzIxRC2bX1o",
@@ -1910,20 +1966,6 @@
       "writeTimestamp": 1785427038230
     },
     {
-      "key": "4346:94TlIIVIORg",
-      "articleId": "4346",
-      "articleTitle": "Big naughty-코발트와 네이비 그 사이",
-      "writer": "doh",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/4346",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/4346",
-      "videoId": "94TlIIVIORg",
-      "watchUrl": "https://www.youtube.com/watch?v=94TlIIVIORg",
-      "embedUrl": "https://www.youtube.com/embed/94TlIIVIORg",
-      "originalUrl": "https://youtu.be/94TlIIVIORg?",
-      "origin": "detail",
-      "writeTimestamp": 1785349767967
-    },
-    {
       "key": "4298:-EIZCnpFRb4",
       "articleId": "4298",
       "articleTitle": "여름에 밴드 찾아 듣는 그 맛 (feat. kwacamolee)",
@@ -1950,6 +1992,20 @@
       "originalUrl": "https://www.youtube.com/embed/DuBgP5G1yrI?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1784986332563
+    },
+    {
+      "key": "4296:Kxk7qpY8cwE",
+      "articleId": "4296",
+      "articleTitle": "slayr - having anxiety is annoying",
+      "writer": "ch1tkeyCHITWORLD",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/4296",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/4296",
+      "videoId": "Kxk7qpY8cwE",
+      "watchUrl": "https://www.youtube.com/watch?v=Kxk7qpY8cwE",
+      "embedUrl": "https://www.youtube.com/embed/Kxk7qpY8cwE",
+      "originalUrl": "https://youtu.be/Kxk7qpY8cwE?",
+      "origin": "detail",
+      "writeTimestamp": 1784943247003
     },
     {
       "key": "4283:59JTmJo2jLM",
@@ -2806,6 +2862,20 @@
       "writeTimestamp": 1781189758913
     },
     {
+      "key": "3671:Kxk7qpY8cwE",
+      "articleId": "3671",
+      "articleTitle": "AMBITION 6/10 -언텔, 해쉬스완, 던말릭",
+      "writer": "2400시간",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/3671",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/3671",
+      "videoId": "Kxk7qpY8cwE",
+      "watchUrl": "https://www.youtube.com/watch?v=Kxk7qpY8cwE",
+      "embedUrl": "https://www.youtube.com/embed/Kxk7qpY8cwE",
+      "originalUrl": "https://youtu.be/Kxk7qpY8cwE?",
+      "origin": "detail",
+      "writeTimestamp": 1781139092390
+    },
+    {
       "key": "3646:b-8vyymBx7w",
       "articleId": "3646",
       "articleTitle": "사이먼 도미닉 - ONYX (2026)",
@@ -2972,6 +3042,20 @@
       "originalUrl": "https://youtu.be/zwf5MpcuKDM?",
       "origin": "summary",
       "writeTimestamp": 1780574488943
+    },
+    {
+      "key": "3535:Kxk7qpY8cwE",
+      "articleId": "3535",
+      "articleTitle": "언텔 - AMBITIUN",
+      "writer": "2400시간",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/3535",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/3535",
+      "videoId": "Kxk7qpY8cwE",
+      "watchUrl": "https://www.youtube.com/watch?v=Kxk7qpY8cwE",
+      "embedUrl": "https://www.youtube.com/embed/Kxk7qpY8cwE",
+      "originalUrl": "https://youtu.be/Kxk7qpY8cwE?",
+      "origin": "detail",
+      "writeTimestamp": 1780557991880
     },
     {
       "key": "3534:ZxvPthCebW8",
@@ -4556,6 +4640,48 @@
       "writeTimestamp": 1777700520883
     },
     {
+      "key": "2176:tKjbJbi1t1w",
+      "articleId": "2176",
+      "articleTitle": "요즘 이 노래에 빠져서 헤어나어지 못 하고 있음",
+      "writer": "2400시간",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2176",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2176",
+      "videoId": "tKjbJbi1t1w",
+      "watchUrl": "https://www.youtube.com/watch?v=tKjbJbi1t1w",
+      "embedUrl": "https://www.youtube.com/embed/tKjbJbi1t1w",
+      "originalUrl": "https://youtu.be/tKjbJbi1t1w?",
+      "origin": "detail",
+      "writeTimestamp": 1777559801880
+    },
+    {
+      "key": "2176:r5T-klac8VY",
+      "articleId": "2176",
+      "articleTitle": "요즘 이 노래에 빠져서 헤어나어지 못 하고 있음",
+      "writer": "2400시간",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2176",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2176",
+      "videoId": "r5T-klac8VY",
+      "watchUrl": "https://www.youtube.com/watch?v=r5T-klac8VY",
+      "embedUrl": "https://www.youtube.com/embed/r5T-klac8VY",
+      "originalUrl": "https://youtu.be/r5T-klac8VY?",
+      "origin": "detail",
+      "writeTimestamp": 1777559801880
+    },
+    {
+      "key": "2176:Gx-ZTpBnCxE",
+      "articleId": "2176",
+      "articleTitle": "요즘 이 노래에 빠져서 헤어나어지 못 하고 있음",
+      "writer": "2400시간",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2176",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2176",
+      "videoId": "Gx-ZTpBnCxE",
+      "watchUrl": "https://www.youtube.com/watch?v=Gx-ZTpBnCxE",
+      "embedUrl": "https://www.youtube.com/embed/Gx-ZTpBnCxE",
+      "originalUrl": "https://youtu.be/Gx-ZTpBnCxE?",
+      "origin": "detail",
+      "writeTimestamp": 1777559801880
+    },
+    {
       "key": "2148:Z2neajn3mCI",
       "articleId": "2148",
       "articleTitle": "'나는 *****를 말할 수 있는 유일한 아시아인이야'",
@@ -4890,6 +5016,34 @@
       "originalUrl": "https://youtu.be/bwVNydbMTO0?",
       "origin": "summary",
       "writeTimestamp": 1777118887560
+    },
+    {
+      "key": "1794:Kxk7qpY8cwE",
+      "articleId": "1794",
+      "articleTitle": "김감전 EP나옴!!!!!!!!!!!!!!!!!! NOISVAN!",
+      "writer": "yes창",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1794",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1794",
+      "videoId": "Kxk7qpY8cwE",
+      "watchUrl": "https://www.youtube.com/watch?v=Kxk7qpY8cwE",
+      "embedUrl": "https://www.youtube.com/embed/Kxk7qpY8cwE",
+      "originalUrl": "https://youtu.be/Kxk7qpY8cwE?",
+      "origin": "detail",
+      "writeTimestamp": 1777094474980
+    },
+    {
+      "key": "1794:tTuYf3eWXlY",
+      "articleId": "1794",
+      "articleTitle": "김감전 EP나옴!!!!!!!!!!!!!!!!!! NOISVAN!",
+      "writer": "yes창",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1794",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1794",
+      "videoId": "tTuYf3eWXlY",
+      "watchUrl": "https://www.youtube.com/watch?v=tTuYf3eWXlY",
+      "embedUrl": "https://www.youtube.com/embed/tTuYf3eWXlY",
+      "originalUrl": "https://youtube.com/watch?v=tTuYf3eWXlY&amp;",
+      "origin": "detail",
+      "writeTimestamp": 1777094474980
     },
     {
       "key": "1793:-LmfocAM9rI",
@@ -5436,6 +5590,20 @@
       "originalUrl": "https://www.youtube.com/embed/6VH5t3L1xI4?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1776599403090
+    },
+    {
+      "key": "1438:Kxk7qpY8cwE",
+      "articleId": "1438",
+      "articleTitle": "오앨추",
+      "writer": "Orlip",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1438",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1438",
+      "videoId": "Kxk7qpY8cwE",
+      "watchUrl": "https://www.youtube.com/watch?v=Kxk7qpY8cwE",
+      "embedUrl": "https://www.youtube.com/embed/Kxk7qpY8cwE",
+      "originalUrl": "https://youtu.be/Kxk7qpY8cwE?",
+      "origin": "detail",
+      "writeTimestamp": 1776597797990
     },
     {
       "key": "1436:lh1JjR0YJIE",
@@ -6138,6 +6306,20 @@
       "writeTimestamp": 1776069220350
     },
     {
+      "key": "989:tTuYf3eWXlY",
+      "articleId": "989",
+      "articleTitle": "EK - 특수머리",
+      "writer": "벌레",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/989",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/989",
+      "videoId": "tTuYf3eWXlY",
+      "watchUrl": "https://www.youtube.com/watch?v=tTuYf3eWXlY",
+      "embedUrl": "https://www.youtube.com/embed/tTuYf3eWXlY",
+      "originalUrl": "https://youtube.com/watch?v=tTuYf3eWXlY&amp;",
+      "origin": "detail",
+      "writeTimestamp": 1776065964997
+    },
+    {
       "key": "984:iFnP6NPZbzM",
       "articleId": "984",
       "articleTitle": "날씨가 너무 화창합니다",
@@ -6234,34 +6416,6 @@
       "originalUrl": "https://youtu.be/ciya_AQu25o?",
       "origin": "summary",
       "writeTimestamp": 1776012525673
-    },
-    {
-      "key": "955:pa4e5C_dLJA",
-      "articleId": "955",
-      "articleTitle": "kanye west-white lines",
-      "writer": "인즈",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/955",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/955",
-      "videoId": "pa4e5C_dLJA",
-      "watchUrl": "https://www.youtube.com/watch?v=pa4e5C_dLJA",
-      "embedUrl": "https://www.youtube.com/embed/pa4e5C_dLJA",
-      "originalUrl": "https://www.youtube.com/embed/pa4e5C_dLJA?feature=oembed",
-      "origin": "detail",
-      "writeTimestamp": 1776011360560
-    },
-    {
-      "key": "954:3kgti2PIIK0",
-      "articleId": "954",
-      "articleTitle": "칸예 bully highs and lows 오리지날 돌려내라!!",
-      "writer": "인즈",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/954",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/954",
-      "videoId": "3kgti2PIIK0",
-      "watchUrl": "https://www.youtube.com/watch?v=3kgti2PIIK0",
-      "embedUrl": "https://www.youtube.com/embed/3kgti2PIIK0",
-      "originalUrl": "https://www.youtube.com/embed/3kgti2PIIK0?feature=oembed",
-      "origin": "detail",
-      "writeTimestamp": 1776010893590
     }
   ]
 }
