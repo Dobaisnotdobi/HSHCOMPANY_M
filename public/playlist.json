@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:50:52.709Z",
+  "generatedAt": "2026-12-05T00:41:51.371Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
   "summaryMatchCount": 190,
@@ -1348,6 +1348,20 @@
       "originalUrl": "https://www.youtube.com/embed/ENlLUljbX3k?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1788232585603
+    },
+    {
+      "key": "4901:LcF9gh7cmak",
+      "articleId": "4901",
+      "articleTitle": "싱드컵떼 이노래 듣고 깜짝 놀람...",
+      "writer": "솜니움",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/4901",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/4901",
+      "videoId": "LcF9gh7cmak",
+      "watchUrl": "https://www.youtube.com/watch?v=LcF9gh7cmak",
+      "embedUrl": "https://www.youtube.com/embed/LcF9gh7cmak",
+      "originalUrl": "https://youtu.be/LcF9gh7cmak?",
+      "origin": "detail",
+      "writeTimestamp": 1788181992693
     },
     {
       "key": "4895:BzIxRC2bX1o",
@@ -6234,20 +6248,6 @@
       "originalUrl": "https://www.youtube.com/watch?v=_zBmzqA8nc8&li",
       "origin": "summary",
       "writeTimestamp": 1776017217897
-    },
-    {
-      "key": "965:8ZZ-Wa97Gd0",
-      "articleId": "965",
-      "articleTitle": "너무 좋아서 11012번 들은 딩고 킬링벌스..",
-      "writer": "yes창",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/965",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/965",
-      "videoId": "8ZZ-Wa97Gd0",
-      "watchUrl": "https://www.youtube.com/watch?v=8ZZ-Wa97Gd0",
-      "embedUrl": "https://www.youtube.com/embed/8ZZ-Wa97Gd0",
-      "originalUrl": "https://www.youtube.com/watch?v=8ZZ-Wa97Gd0",
-      "origin": "detail",
-      "writeTimestamp": 1776015032930
     }
   ]
 }
