@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-08T06:44:53.426Z",
+  "generatedAt": "2026-12-09T03:45:47.978Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 189,
-  "detailMatchCount": 262,
+  "summaryMatchCount": 190,
+  "detailMatchCount": 263,
   "items": [
+    {
+      "key": "6220:EXyV9wagx4I",
+      "articleId": "6220",
+      "articleTitle": "창모 - IMPULSE (LIVE) | MONOLITH AT SEJONG GRAND THEATER",
+      "writer": "단감씨",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6220",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6220",
+      "videoId": "EXyV9wagx4I",
+      "watchUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I",
+      "embedUrl": "https://www.youtube.com/embed/EXyV9wagx4I",
+      "originalUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I&li",
+      "origin": "summary",
+      "writeTimestamp": 1796723469703
+    },
     {
       "key": "6214:kgplNxRbbaM",
       "articleId": "6214",
@@ -270,20 +284,6 @@
       "originalUrl": "https://youtu.be/nzPbn_mvkzY?",
       "origin": "summary",
       "writeTimestamp": 1794368908030
-    },
-    {
-      "key": "5817:9FoNa4l7Trc",
-      "articleId": "5817",
-      "articleTitle": "이거다 올해의 앨범…",
-      "writer": "ch1tkeyCHITWORLD",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5817",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5817",
-      "videoId": "9FoNa4l7Trc",
-      "watchUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc",
-      "embedUrl": "https://www.youtube.com/embed/9FoNa4l7Trc",
-      "originalUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc&amp;li",
-      "origin": "detail",
-      "writeTimestamp": 1794349278050
     },
     {
       "key": "5810:0kKJFD9OlQY",
@@ -734,6 +734,20 @@
       "writeTimestamp": 1792552526730
     },
     {
+      "key": "5570:EXyV9wagx4I",
+      "articleId": "5570",
+      "articleTitle": "혹시 the weeknd 아시나요?",
+      "writer": "bys33544",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5570",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5570",
+      "videoId": "EXyV9wagx4I",
+      "watchUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I",
+      "embedUrl": "https://www.youtube.com/embed/EXyV9wagx4I",
+      "originalUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I&amp;li",
+      "origin": "detail",
+      "writeTimestamp": 1792420033073
+    },
+    {
       "key": "5569:X5e5YyXLX18",
       "articleId": "5569",
       "articleTitle": "진심이었던 사람만 바보가 돼",
@@ -914,20 +928,6 @@
       "originalUrl": "https://youtu.be/4lN3fJcPgjU?",
       "origin": "summary",
       "writeTimestamp": 1792053270170
-    },
-    {
-      "key": "5486:9FoNa4l7Trc",
-      "articleId": "5486",
-      "articleTitle": "선진,재림 GMBT",
-      "writer": "haneul57",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/5486",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/5486",
-      "videoId": "9FoNa4l7Trc",
-      "watchUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc",
-      "embedUrl": "https://www.youtube.com/embed/9FoNa4l7Trc",
-      "originalUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc&amp;li",
-      "origin": "detail",
-      "writeTimestamp": 1791785549397
     },
     {
       "key": "5429:4gVTeMxJ32M",
@@ -2386,6 +2386,20 @@
       "writeTimestamp": 1783251174247
     },
     {
+      "key": "4087:EXyV9wagx4I",
+      "articleId": "4087",
+      "articleTitle": "The koxx - RED",
+      "writer": "MTN",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/4087",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/4087",
+      "videoId": "EXyV9wagx4I",
+      "watchUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I",
+      "embedUrl": "https://www.youtube.com/embed/EXyV9wagx4I",
+      "originalUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I&amp;li",
+      "origin": "detail",
+      "writeTimestamp": 1783219072290
+    },
+    {
       "key": "4083:olzR1p2FhzY",
       "articleId": "4083",
       "articleTitle": "JM Season 2 | Just Music - 파급효과2",
@@ -3086,20 +3100,6 @@
       "writeTimestamp": 1780574488943
     },
     {
-      "key": "3535:9FoNa4l7Trc",
-      "articleId": "3535",
-      "articleTitle": "언텔 - AMBITIUN",
-      "writer": "2400시간",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/3535",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/3535",
-      "videoId": "9FoNa4l7Trc",
-      "watchUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc",
-      "embedUrl": "https://www.youtube.com/embed/9FoNa4l7Trc",
-      "originalUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc&amp;li",
-      "origin": "detail",
-      "writeTimestamp": 1780557991880
-    },
-    {
       "key": "3534:ZxvPthCebW8",
       "articleId": "3534",
       "articleTitle": "힙합은아니지만 새빛-지고피다",
@@ -3532,20 +3532,6 @@
       "originalUrl": "https://youtu.be/xbyz5DylxkQ?",
       "origin": "summary",
       "writeTimestamp": 1779708429520
-    },
-    {
-      "key": "3256:9FoNa4l7Trc",
-      "articleId": "3256",
-      "articleTitle": "에픽하이 4집 리뷰추천합니다!",
-      "writer": "주머니속사진",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/3256",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/3256",
-      "videoId": "9FoNa4l7Trc",
-      "watchUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc",
-      "embedUrl": "https://www.youtube.com/embed/9FoNa4l7Trc",
-      "originalUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc&amp;li",
-      "origin": "detail",
-      "writeTimestamp": 1779593997893
     },
     {
       "key": "3251:9Rt9hkooRPY",
@@ -4626,6 +4612,20 @@
       "writeTimestamp": 1777751079597
     },
     {
+      "key": "2364:EXyV9wagx4I",
+      "articleId": "2364",
+      "articleTitle": "라드뮤지엄(Rad Museum)-4D(feat. 미소(Miso), 로꼬(LOCO))",
+      "writer": "yinsinhoo",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/2364",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/2364",
+      "videoId": "EXyV9wagx4I",
+      "watchUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I",
+      "embedUrl": "https://www.youtube.com/embed/EXyV9wagx4I",
+      "originalUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I&amp;li",
+      "origin": "detail",
+      "writeTimestamp": 1777748691567
+    },
+    {
       "key": "2356:0bjJdR0CpO4",
       "articleId": "2356",
       "articleTitle": "keshi - 2 soon",
@@ -5158,20 +5158,6 @@
       "writeTimestamp": 1776969144897
     },
     {
-      "key": "1722:9FoNa4l7Trc",
-      "articleId": "1722",
-      "articleTitle": "이거 진짜 나만아는듯",
-      "writer": "Gangbool",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1722",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1722",
-      "videoId": "9FoNa4l7Trc",
-      "watchUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc",
-      "embedUrl": "https://www.youtube.com/embed/9FoNa4l7Trc",
-      "originalUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc&amp;li",
-      "origin": "detail",
-      "writeTimestamp": 1776945731630
-    },
-    {
       "key": "1718:Qn8F_u0vBNI",
       "articleId": "1718",
       "articleTitle": "디깅하다 찾은 몽글몽글 r&b",
@@ -5620,6 +5606,20 @@
       "writeTimestamp": 1776585321990
     },
     {
+      "key": "1426:EXyV9wagx4I",
+      "articleId": "1426",
+      "articleTitle": "역시 내 친구들이야",
+      "writer": "Orlip",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1426",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1426",
+      "videoId": "EXyV9wagx4I",
+      "watchUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I",
+      "embedUrl": "https://www.youtube.com/embed/EXyV9wagx4I",
+      "originalUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I&amp;li",
+      "origin": "detail",
+      "writeTimestamp": 1776585321990
+    },
+    {
       "key": "1424:blhOYQ_D-N0",
       "articleId": "1424",
       "articleTitle": "빌스택스 앨범 전곡 맛보기",
@@ -5788,6 +5788,20 @@
       "writeTimestamp": 1776442848940
     },
     {
+      "key": "1311:9FoNa4l7Trc",
+      "articleId": "1311",
+      "articleTitle": "칸예 beauty and beast 수정본 비트에 현악기 추가",
+      "writer": "인즈",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1311",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1311",
+      "videoId": "9FoNa4l7Trc",
+      "watchUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc",
+      "embedUrl": "https://www.youtube.com/embed/9FoNa4l7Trc",
+      "originalUrl": "https://www.youtube.com/watch?v=9FoNa4l7Trc&amp;li",
+      "origin": "detail",
+      "writeTimestamp": 1776437587393
+    },
+    {
       "key": "1307:tIAhmR14O20",
       "articleId": "1307",
       "articleTitle": "난 절대로 안 쳐 탭 뒤지기 전까지 원투 스텝",
@@ -5926,6 +5940,20 @@
       "originalUrl": "https://youtu.be/NROJzTGWip8?",
       "origin": "summary",
       "writeTimestamp": 1776356073577
+    },
+    {
+      "key": "1260:EXyV9wagx4I",
+      "articleId": "1260",
+      "articleTitle": "패닉 2집 - 밑",
+      "writer": "시분펍",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1260",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1260",
+      "videoId": "EXyV9wagx4I",
+      "watchUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I",
+      "embedUrl": "https://www.youtube.com/embed/EXyV9wagx4I",
+      "originalUrl": "https://www.youtube.com/watch?v=EXyV9wagx4I&amp;li",
+      "origin": "detail",
+      "writeTimestamp": 1776347256960
     },
     {
       "key": "1257:qN4ooNx77u0",
