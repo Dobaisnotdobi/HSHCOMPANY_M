@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-10T07:51:27.279Z",
+  "generatedAt": "2026-12-11T09:31:01.009Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
   "summaryMatchCount": 190,
-  "detailMatchCount": 258,
+  "detailMatchCount": 259,
   "items": [
+    {
+      "key": "6264:KCQ5Vcp4uKo",
+      "articleId": "6264",
+      "articleTitle": "Don Toliver - OCTANE",
+      "writer": "오베르도",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6264",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6264",
+      "videoId": "KCQ5Vcp4uKo",
+      "watchUrl": "https://www.youtube.com/watch?v=KCQ5Vcp4uKo",
+      "embedUrl": "https://www.youtube.com/embed/KCQ5Vcp4uKo",
+      "originalUrl": "https://www.youtube.com/embed/KCQ5Vcp4uKo?feature=oembed",
+      "origin": "detail",
+      "writeTimestamp": 1796974974470
+    },
     {
       "key": "6220:EXyV9wagx4I",
       "articleId": "6220",
@@ -5984,6 +5998,20 @@
       "writeTimestamp": 1776235735720
     },
     {
+      "key": "1170:VOx12VDOkQY",
+      "articleId": "1170",
+      "articleTitle": "어제 추천하려 했던 곡",
+      "writer": "한세현",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1170",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1170",
+      "videoId": "VOx12VDOkQY",
+      "watchUrl": "https://www.youtube.com/watch?v=VOx12VDOkQY",
+      "embedUrl": "https://www.youtube.com/embed/VOx12VDOkQY",
+      "originalUrl": "https://youtu.be/VOx12VDOkQY?",
+      "origin": "detail",
+      "writeTimestamp": 1776227786750
+    },
+    {
       "key": "1154:EmGV8AyBvYU",
       "articleId": "1154",
       "articleTitle": "제 앨범입니다) GLARE",
@@ -6262,20 +6290,6 @@
       "originalUrl": "https://www.youtube.com/embed/iFnP6NPZbzM?feature=oembed",
       "origin": "detail",
       "writeTimestamp": 1776057674733
-    },
-    {
-      "key": "982:h9eqGcij9W0",
-      "articleId": "982",
-      "articleTitle": "익페힙합에 흥미가 있다면?",
-      "writer": "오베르도",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/982",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/982",
-      "videoId": "h9eqGcij9W0",
-      "watchUrl": "https://www.youtube.com/watch?v=h9eqGcij9W0",
-      "embedUrl": "https://www.youtube.com/embed/h9eqGcij9W0",
-      "originalUrl": "https://www.youtube.com/embed/h9eqGcij9W0?feature=oembed",
-      "origin": "detail",
-      "writeTimestamp": 1776050380903
     }
   ]
 }
