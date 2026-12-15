@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-14T07:44:36.789Z",
+  "generatedAt": "2026-12-15T14:02:57.628Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 190,
+  "summaryMatchCount": 191,
   "detailMatchCount": 0,
   "items": [
+    {
+      "key": "6312:60irn7oW-Cc",
+      "articleId": "6312",
+      "articleTitle": "창모 - UGRS RIGHT HERE! (LIVE) | MONOLITH AT SEJONG GRAND THEATER",
+      "writer": "단감씨",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6312",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6312",
+      "videoId": "60irn7oW-Cc",
+      "watchUrl": "https://www.youtube.com/watch?v=60irn7oW-Cc",
+      "embedUrl": "https://www.youtube.com/embed/60irn7oW-Cc",
+      "originalUrl": "https://www.youtube.com/watch?v=60irn7oW-Cc&li",
+      "origin": "summary",
+      "writeTimestamp": 1797234349870
+    },
     {
       "key": "6220:EXyV9wagx4I",
       "articleId": "6220",
