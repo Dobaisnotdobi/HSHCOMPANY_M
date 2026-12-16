@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-15T14:02:57.628Z",
+  "generatedAt": "2026-12-16T08:42:16.487Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 191,
+  "summaryMatchCount": 192,
   "detailMatchCount": 0,
   "items": [
+    {
+      "key": "6333:E_DhzCi3JK0",
+      "articleId": "6333",
+      "articleTitle": "인디고 YF 첫 뮤직비디오",
+      "writer": "해온반",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6333",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6333",
+      "videoId": "E_DhzCi3JK0",
+      "watchUrl": "https://www.youtube.com/watch?v=E_DhzCi3JK0",
+      "embedUrl": "https://www.youtube.com/embed/E_DhzCi3JK0",
+      "originalUrl": "https://youtu.be/E_DhzCi3JK0?",
+      "origin": "summary",
+      "writeTimestamp": 1797350244457
+    },
     {
       "key": "6312:60irn7oW-Cc",
       "articleId": "6312",
