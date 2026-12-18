@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-17T22:02:32.915Z",
+  "generatedAt": "2026-12-18T21:46:28.626Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
   "summaryMatchCount": 192,
   "detailMatchCount": 0,
   "items": [
+    {
+      "key": "6352:cCpBqHKPh-E",
+      "articleId": "6352",
+      "articleTitle": "ABM _ 귀귀 • 강강술래",
+      "writer": "OPHARACHI",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6352",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6352",
+      "videoId": "cCpBqHKPh-E",
+      "watchUrl": "https://www.youtube.com/watch?v=cCpBqHKPh-E",
+      "embedUrl": "https://www.youtube.com/embed/cCpBqHKPh-E",
+      "originalUrl": "https://youtu.be/cCpBqHKPh-E?",
+      "origin": "summary",
+      "writeTimestamp": 1797593878030
+    },
     {
       "key": "6333:E_DhzCi3JK0",
       "articleId": "6333",
@@ -2678,20 +2692,6 @@
       "originalUrl": "https://youtu.be/u304mBmRFok?",
       "origin": "summary",
       "writeTimestamp": 1776091850677
-    },
-    {
-      "key": "999:pTMiaUgHyGw",
-      "articleId": "999",
-      "articleTitle": "스윙스 - Keep Going 2",
-      "writer": "단감씨",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/999",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/999",
-      "videoId": "pTMiaUgHyGw",
-      "watchUrl": "https://www.youtube.com/watch?v=pTMiaUgHyGw",
-      "embedUrl": "https://www.youtube.com/embed/pTMiaUgHyGw",
-      "originalUrl": "https://www.youtube.com/watch?v=pTMiaUgHyGw&li",
-      "origin": "summary",
-      "writeTimestamp": 1776072616987
     }
   ]
 }
