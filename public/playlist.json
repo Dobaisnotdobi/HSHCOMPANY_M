@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-20T21:11:26.177Z",
+  "generatedAt": "2026-12-22T00:12:46.724Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
   "summaryMatchCount": 192,
   "detailMatchCount": 0,
   "items": [
+    {
+      "key": "6376:-J2_lCVz6v4",
+      "articleId": "6376",
+      "articleTitle": "노엘 냥이가 있는 노래",
+      "writer": "Oldhoon",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6376",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6376",
+      "videoId": "-J2_lCVz6v4",
+      "watchUrl": "https://www.youtube.com/watch?v=-J2_lCVz6v4",
+      "embedUrl": "https://www.youtube.com/embed/-J2_lCVz6v4",
+      "originalUrl": "https://youtu.be/-J2_lCVz6v4?",
+      "origin": "summary",
+      "writeTimestamp": 1797832225327
+    },
     {
       "key": "6352:cCpBqHKPh-E",
       "articleId": "6352",
@@ -2678,20 +2692,6 @@
       "originalUrl": "https://youtu.be/rb6JYwYwZUM?t=180",
       "origin": "summary",
       "writeTimestamp": 1776095396583
-    },
-    {
-      "key": "1029:u304mBmRFok",
-      "articleId": "1029",
-      "articleTitle": "데카당 - 일당백",
-      "writer": "츠키",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1029",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1029",
-      "videoId": "u304mBmRFok",
-      "watchUrl": "https://www.youtube.com/watch?v=u304mBmRFok",
-      "embedUrl": "https://www.youtube.com/embed/u304mBmRFok",
-      "originalUrl": "https://youtu.be/u304mBmRFok?",
-      "origin": "summary",
-      "writeTimestamp": 1776091850677
     }
   ]
 }
