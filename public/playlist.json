@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T22:28:43.297Z",
+  "generatedAt": "2026-12-26T21:28:16.005Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 192,
+  "summaryMatchCount": 191,
   "detailMatchCount": 0,
   "items": [
     {
@@ -1250,20 +1250,6 @@
       "originalUrl": "https://www.youtube.com/watch?v=0q6DR6EiPPo&li",
       "origin": "summary",
       "writeTimestamp": 1780800199260
-    },
-    {
-      "key": "3545:zwf5MpcuKDM",
-      "articleId": "3545",
-      "articleTitle": "Masego - Tadow",
-      "writer": "JHOUKF",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/3545",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/3545",
-      "videoId": "zwf5MpcuKDM",
-      "watchUrl": "https://www.youtube.com/watch?v=zwf5MpcuKDM",
-      "embedUrl": "https://www.youtube.com/embed/zwf5MpcuKDM",
-      "originalUrl": "https://youtu.be/zwf5MpcuKDM?",
-      "origin": "summary",
-      "writeTimestamp": 1780574488943
     },
     {
       "key": "3534:ZxvPthCebW8",
