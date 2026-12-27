@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T21:28:16.005Z",
+  "generatedAt": "2026-12-27T22:02:05.858Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 191,
+  "summaryMatchCount": 190,
   "detailMatchCount": 0,
   "items": [
     {
@@ -2664,20 +2664,6 @@
       "originalUrl": "https://youtu.be/8_GyMJb2i7E?",
       "origin": "summary",
       "writeTimestamp": 1776096874643
-    },
-    {
-      "key": "1049:rb6JYwYwZUM",
-      "articleId": "1049",
-      "articleTitle": "SSPOP 3 미리듣기?",
-      "writer": "공백",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1049",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1049",
-      "videoId": "rb6JYwYwZUM",
-      "watchUrl": "https://www.youtube.com/watch?v=rb6JYwYwZUM",
-      "embedUrl": "https://www.youtube.com/embed/rb6JYwYwZUM",
-      "originalUrl": "https://youtu.be/rb6JYwYwZUM?t=180",
-      "origin": "summary",
-      "writeTimestamp": 1776095396583
     }
   ]
 }
