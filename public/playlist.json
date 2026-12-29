@@ -1,10 +1,38 @@
 {
-  "generatedAt": "2026-12-27T22:02:05.858Z",
+  "generatedAt": "2026-12-29T01:43:54.666Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 190,
+  "summaryMatchCount": 191,
   "detailMatchCount": 0,
   "items": [
+    {
+      "key": "6452:df-3ezuu-uA",
+      "articleId": "6452",
+      "articleTitle": "이태원 공연에서 촬영한 Just Music - MIXWELL 뮤직비디오 출시",
+      "writer": "해온반",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6452",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6452",
+      "videoId": "df-3ezuu-uA",
+      "watchUrl": "https://www.youtube.com/watch?v=df-3ezuu-uA",
+      "embedUrl": "https://www.youtube.com/embed/df-3ezuu-uA",
+      "originalUrl": "https://youtu.be/df-3ezuu-uA?",
+      "origin": "summary",
+      "writeTimestamp": 1798454010923
+    },
+    {
+      "key": "6447:xH_L6L5NWC0",
+      "articleId": "6447",
+      "articleTitle": "지금 들어도 트렌디한 앨범 [키드밀리 - AI, THE PLAYLIST]",
+      "writer": "민초맛해장국",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6447",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6447",
+      "videoId": "xH_L6L5NWC0",
+      "watchUrl": "https://www.youtube.com/watch?v=xH_L6L5NWC0",
+      "embedUrl": "https://www.youtube.com/embed/xH_L6L5NWC0",
+      "originalUrl": "https://youtu.be/xH_L6L5NWC0?",
+      "origin": "summary",
+      "writeTimestamp": 1798427063410
+    },
     {
       "key": "6376:-J2_lCVz6v4",
       "articleId": "6376",
@@ -2650,20 +2678,6 @@
       "originalUrl": "https://youtu.be/MgI76bh6yyg?",
       "origin": "summary",
       "writeTimestamp": 1776201726740
-    },
-    {
-      "key": "1055:8_GyMJb2i7E",
-      "articleId": "1055",
-      "articleTitle": "(신종자수방법)이슬림탄탄-서울대입구",
-      "writer": "독꼬붕",
-      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/1055",
-      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/1055",
-      "videoId": "8_GyMJb2i7E",
-      "watchUrl": "https://www.youtube.com/watch?v=8_GyMJb2i7E",
-      "embedUrl": "https://www.youtube.com/embed/8_GyMJb2i7E",
-      "originalUrl": "https://youtu.be/8_GyMJb2i7E?",
-      "origin": "summary",
-      "writeTimestamp": 1776096874643
     }
   ]
 }
