@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-29T01:43:54.666Z",
+  "generatedAt": "2026-12-29T23:15:08.105Z",
   "pageCount": 40,
   "sourceArticleCount": 600,
-  "summaryMatchCount": 191,
+  "summaryMatchCount": 192,
   "detailMatchCount": 0,
   "items": [
+    {
+      "key": "6464:n9_7G8eIirQ",
+      "articleId": "6464",
+      "articleTitle": "hyeminsong & 그냥노창 - TSOT nc",
+      "writer": "해온반",
+      "sourceUrl": "https://cafe.naver.com/f-e/cafes/31702916/articles/6464",
+      "mobileSourceUrl": "https://m.cafe.naver.com/ca-fe/web/cafes/31702916/articles/6464",
+      "videoId": "n9_7G8eIirQ",
+      "watchUrl": "https://www.youtube.com/watch?v=n9_7G8eIirQ",
+      "embedUrl": "https://www.youtube.com/embed/n9_7G8eIirQ",
+      "originalUrl": "https://youtu.be/n9_7G8eIirQ?",
+      "origin": "summary",
+      "writeTimestamp": 1798557934757
+    },
     {
       "key": "6452:df-3ezuu-uA",
       "articleId": "6452",
